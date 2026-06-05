@@ -77,6 +77,7 @@ export default function CheckoutPage() {
     <>
       <H1>Checkout</H1>
       <Stack gap={16}>
+        <Slot name="checkout.sections" />
         <Card>
           <H2>Order summary</H2>
           {cart.items.map((i) => (

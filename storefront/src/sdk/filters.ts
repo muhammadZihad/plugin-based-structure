@@ -9,7 +9,7 @@
  * before resolving — this is what makes the confirmation-modal module possible
  * without the engine knowing the module exists.
  */
-export type FilterName = 'checkout.confirm_place_order';
+export type FilterName = 'checkout.confirm_place_order' | 'cart.checkout_href';
 export type FilterContext = Record<string, unknown>;
 
 type Subscriber<T> = {

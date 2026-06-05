@@ -1,0 +1,24 @@
+{
+    "name": "acme/shipping-address",
+    "description": "Captures a shipping address before checkout.",
+    "type": "library",
+    "version": "0.1.0",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.2",
+        "acme/engine": "^0.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Acme\\ShippingAddress\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Acme\\ShippingAddress\\ShippingAddressServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable"
+}

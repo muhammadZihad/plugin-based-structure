@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "052f7f5723960b6273c283d34d17de99",
+    "content-hash": "a7efc30be0435c170c1956544444aa02",
     "packages": [
         {
             "name": "acme/auth-google",
@@ -144,6 +144,40 @@
                 "proprietary"
             ],
             "description": "Stripe payment gateway module.",
+            "transport-options": {
+                "symlink": true,
+                "relative": true
+            }
+        },
+        {
+            "name": "acme/shipping-address",
+            "version": "0.1.0",
+            "dist": {
+                "type": "path",
+                "url": "../modules/shipping-address",
+                "reference": "a1a36312a963d74ce0948293dbf02435fdb22be3"
+            },
+            "require": {
+                "acme/engine": "^0.1",
+                "php": "^8.2"
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "Acme\\ShippingAddress\\ShippingAddressServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Acme\\ShippingAddress\\": "src/"
+                }
+            },
+            "license": [
+                "proprietary"
+            ],
+            "description": "Captures a shipping address before checkout.",
             "transport-options": {
                 "symlink": true,
                 "relative": true

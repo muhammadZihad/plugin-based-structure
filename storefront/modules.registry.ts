@@ -6,3 +6,4 @@
 import '@acme/payment-stripe';
 import '@acme/auth-google';
 import '@acme/checkout-confirm';
+import '@acme/shipping-address';

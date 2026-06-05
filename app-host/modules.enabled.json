@@ -4,6 +4,7 @@
   "modules": [
     "payment-stripe",
     "auth-google",
-    "checkout-confirm"
+    "checkout-confirm",
+    "shipping-address"
   ]
 }

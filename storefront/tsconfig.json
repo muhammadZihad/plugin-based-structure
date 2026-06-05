@@ -34,6 +34,9 @@
       ],
       "@acme/checkout-confirm": [
         "./src/modules/checkout-confirm/index"
+      ],
+      "@acme/shipping-address": [
+        "./src/modules/shipping-address/index"
       ]
     },
     "plugins": [

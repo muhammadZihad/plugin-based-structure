@@ -4,7 +4,8 @@ export type SlotName =
   | 'checkout.payment_methods'
   | 'auth.login_providers'
   | 'product.tabs'
-  | 'app.root';
+  | 'app.root'
+  | 'checkout.sections';
 
 export type SlotContext = Record<string, unknown>;
 

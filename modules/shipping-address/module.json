@@ -1,0 +1,10 @@
+{
+  "name": "shipping-address",
+  "version": "0.1.0",
+  "title": "Shipping Address",
+  "engine": "^0.1",
+  "provider": "Acme\\ShippingAddress\\ShippingAddressServiceProvider",
+  "dependencies": {},
+  "provides": ["filter:cart.checkout_href", "slot:checkout.sections"],
+  "frontend": { "package": "@acme/shipping-address", "version": "0.1.0" }
+}
