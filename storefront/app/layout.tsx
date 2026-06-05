@@ -1,6 +1,7 @@
 import '../modules.registry'; // runs all module register() calls
 import React from 'react';
 import Link from 'next/link';
+import { Slot } from '@acme/sdk';
 
 export const metadata = { title: 'Arc Storefront', description: 'Modular e-commerce prototype' };
 
@@ -41,6 +42,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </Link>
         </header>
         <main style={{ maxWidth: 920, margin: '0 auto', padding: '2rem 1.5rem' }}>{children}</main>
+        <Slot name="app.root" />
       </body>
     </html>
   );

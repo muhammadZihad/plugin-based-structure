@@ -3,7 +3,8 @@ import type { ComponentType } from 'react';
 export type SlotName =
   | 'checkout.payment_methods'
   | 'auth.login_providers'
-  | 'product.tabs';
+  | 'product.tabs'
+  | 'app.root';
 
 export type SlotContext = Record<string, unknown>;
 

@@ -10,6 +10,7 @@
         "acme/engine": "*",
         "acme/payment-stripe": "*",
         "acme/auth-google": "*",
+        "acme/checkout-confirm": "*",
         "laravel/framework": "^13.8",
         "laravel/sanctum": "^4.0",
         "laravel/socialite": "^5.13",
@@ -19,7 +20,8 @@
     "repositories": [
         { "type": "path", "url": "../engine", "options": { "symlink": true } },
         { "type": "path", "url": "../modules/payment-stripe", "options": { "symlink": true } },
-        { "type": "path", "url": "../modules/auth-google", "options": { "symlink": true } }
+        { "type": "path", "url": "../modules/auth-google", "options": { "symlink": true } },
+        { "type": "path", "url": "../modules/checkout-confirm", "options": { "symlink": true } }
     ],
     "require-dev": {
         "fakerphp/faker": "^1.23",
@@ -82,7 +84,8 @@
         "laravel": {
             "dont-discover": [
                 "acme/payment-stripe",
-                "acme/auth-google"
+                "acme/auth-google",
+                "acme/checkout-confirm"
             ]
         }
     },

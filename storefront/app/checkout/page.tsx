@@ -1,7 +1,7 @@
 'use client';
 import React, { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
-import { apiClient, Slot } from '@acme/sdk';
+import { apiClient, Slot, filter } from '@acme/sdk';
 import { Card, H1, H2, Stack, Button, money } from '@acme/ui';
 
 type PaymentMethod = { key: string; label: string };
@@ -30,8 +30,20 @@ export default function CheckoutPage() {
 
   async function placeOrder() {
     if (!cart) return;
-    setBusy(true);
     setError(null);
+
+    // Extension point: any module may gate the action (e.g. a confirmation modal).
+    // The engine knows nothing about who subscribes — if no module is registered,
+    // `proceed` stays `true` and checkout continues unchanged.
+    const proceed = await filter<boolean>('checkout.confirm_place_order', true, {
+      gateway: selected,
+      total_cents: cart.total_cents,
+      currency: 'USD',
+      items: cart.items,
+    });
+    if (!proceed) return;
+
+    setBusy(true);
     try {
       const res = await apiClient.post<{ order: { id: number; status: string }; payment: { client_payload?: { client_secret?: string } } }>(
         '/api/checkout',

@@ -1,0 +1,10 @@
+{
+  "name": "checkout-confirm",
+  "version": "0.1.0",
+  "title": "Checkout Confirmation Modal",
+  "engine": "^0.1",
+  "provider": "Acme\\CheckoutConfirm\\CheckoutConfirmServiceProvider",
+  "dependencies": {},
+  "provides": ["filter:checkout.confirm_place_order"],
+  "frontend": { "package": "@acme/checkout-confirm", "version": "0.1.0" }
+}

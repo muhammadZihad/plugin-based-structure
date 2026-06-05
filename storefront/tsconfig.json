@@ -31,6 +31,9 @@
       ],
       "@acme/auth-google": [
         "./src/modules/auth-google/index"
+      ],
+      "@acme/checkout-confirm": [
+        "./src/modules/checkout-confirm/index"
       ]
     },
     "plugins": [

@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "54c51beafa40f888f57df48028a2a89c",
+    "content-hash": "052f7f5723960b6273c283d34d17de99",
     "packages": [
         {
             "name": "acme/auth-google",
@@ -36,6 +36,40 @@
                 "proprietary"
             ],
             "description": "Google OAuth auth provider module.",
+            "transport-options": {
+                "symlink": true,
+                "relative": true
+            }
+        },
+        {
+            "name": "acme/checkout-confirm",
+            "version": "0.1.0",
+            "dist": {
+                "type": "path",
+                "url": "../modules/checkout-confirm",
+                "reference": "081bf4fb70da198f6875eb6ccd62bc34e44a3fdf"
+            },
+            "require": {
+                "acme/engine": "^0.1",
+                "php": "^8.2"
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "Acme\\CheckoutConfirm\\CheckoutConfirmServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Acme\\CheckoutConfirm\\": "src/"
+                }
+            },
+            "license": [
+                "proprietary"
+            ],
+            "description": "Adds a confirmation modal before order placement.",
             "transport-options": {
                 "symlink": true,
                 "relative": true

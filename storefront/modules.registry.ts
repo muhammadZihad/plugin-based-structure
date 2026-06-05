@@ -5,3 +5,4 @@
 // These imports run each module's `register(...)` calls.
 import '@acme/payment-stripe';
 import '@acme/auth-google';
+import '@acme/checkout-confirm';

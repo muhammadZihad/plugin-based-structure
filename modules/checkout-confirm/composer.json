@@ -1,0 +1,24 @@
+{
+    "name": "acme/checkout-confirm",
+    "description": "Adds a confirmation modal before order placement.",
+    "type": "library",
+    "version": "0.1.0",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.2",
+        "acme/engine": "^0.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Acme\\CheckoutConfirm\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Acme\\CheckoutConfirm\\CheckoutConfirmServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable"
+}
