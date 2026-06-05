@@ -1,0 +1,10 @@
+{
+  "name": "auth-google",
+  "version": "0.1.0",
+  "title": "Google OAuth",
+  "engine": "^0.1",
+  "provider": "Acme\\AuthGoogle\\AuthGoogleServiceProvider",
+  "dependencies": {},
+  "provides": ["auth.provider:google"],
+  "frontend": { "package": "@acme/auth-google", "version": "0.1.0" }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "payment-stripe",
+  "version": "0.1.0",
+  "title": "Stripe Payments",
+  "engine": "^0.1",
+  "provider": "Acme\\PaymentStripe\\PaymentStripeServiceProvider",
+  "dependencies": {},
+  "provides": ["payment.gateway:stripe"],
+  "frontend": { "package": "@acme/payment-stripe", "version": "0.1.0" }
+}

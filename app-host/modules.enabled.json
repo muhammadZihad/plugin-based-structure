@@ -1,0 +1,8 @@
+{
+  "client": "prototype",
+  "engine": "0.1.0",
+  "modules": [
+    "payment-stripe",
+    "auth-google"
+  ]
+}

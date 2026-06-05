@@ -1,0 +1,29 @@
+{
+    "name": "acme/engine",
+    "description": "Modular e-commerce engine (core).",
+    "type": "library",
+    "version": "0.1.0",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^11.0|^12.0|^13.0",
+        "illuminate/database": "^11.0|^12.0|^13.0",
+        "illuminate/http": "^11.0|^12.0|^13.0",
+        "illuminate/auth": "^11.0|^12.0|^13.0",
+        "composer/semver": "^3.4",
+        "laravel/sanctum": "^4.0|^5.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Acme\\Engine\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Acme\\Engine\\Providers\\EngineServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable"
+}

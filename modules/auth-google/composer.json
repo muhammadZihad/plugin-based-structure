@@ -1,0 +1,25 @@
+{
+    "name": "acme/auth-google",
+    "description": "Google OAuth auth provider module.",
+    "type": "library",
+    "version": "0.1.0",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.2",
+        "acme/engine": "^0.1",
+        "laravel/socialite": "^5.13"
+    },
+    "autoload": {
+        "psr-4": {
+            "Acme\\AuthGoogle\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Acme\\AuthGoogle\\AuthGoogleServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable"
+}
